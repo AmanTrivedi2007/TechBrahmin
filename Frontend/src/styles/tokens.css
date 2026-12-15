@@ -1,0 +1,56 @@
+/* Owns the theme, spacing, radius and type-scale tokens. */
+@layer tokens {
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #F4F6FA;
+    --surface: #FFFFFF;
+    --surface-2: #E9EDF4;
+    --ink: #0B1220;
+    --ink-muted: #4F5B70;
+    --line: #CBD3E1;
+    --accent: #1F4BFF;
+    --accent-hover: #1738CC;
+    --accent-contrast: #FFFFFF;
+    --link: #1F4BFF;
+    --panel-bg: #1F4BFF;
+    --panel-ink: #FFFFFF;
+    --panel-highlight: #FFC247;
+    --panel-screen: color-mix(in srgb, var(--panel-bg) 80%, #000);
+    --status-progress: #805B12;
+    --status-complete: #356A4A;
+    --success: #0F7B4A;
+    --error: #A62D2D;
+    --danger: #B3261E;
+    --radius: 6px;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0A0F1C;
+    --surface: #121A2B;
+    --surface-2: #18223A;
+    --ink: #EEF2FA;
+    --ink-muted: #9FABC0;
+    --line: #26314A;
+    --accent: #3D66FF;
+    --accent-hover: #2F55EE;
+    --accent-contrast: #FFFFFF;
+    --link: #7C9BFF;
+    --panel-bg: #243FCC;
+    --panel-ink: #FFFFFF;
+    --panel-highlight: #FFC247;
+    --panel-screen: color-mix(in srgb, var(--panel-bg) 80%, #000);
+    --status-progress: #D6A84F;
+    --status-complete: #86BE98;
+    --success: #5FD39A;
+    --error: #FF8F8F;
+    --danger: #FF8A84;
+    --radius: 6px;
+  }
+  :root {
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 48px;
+  }
+}

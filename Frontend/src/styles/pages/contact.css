@@ -1,0 +1,42 @@
+/* Owns Contact-page presentation pending the dedicated redesign. */
+@layer pages {
+  .contact-layout { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; align-items: start; }
+  .contact-intro { grid-column: 1 / span 5; }
+  .contact-details { display: grid; gap: 6px; margin-top: 32px; }
+  .contact-details span { color: var(--ink-muted); font-size: 15px; font-weight: 600; }
+  .contact-details a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .contact-form { grid-column: 6 / -1; padding: clamp(24px, 3vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+  .field { min-width: 0; }
+  .field--wide { grid-column: 1 / -1; }
+  .field__label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; color: var(--ink); font-size: 15px; font-weight: 600; }
+  .field__optional { color: var(--ink-muted); font-weight: 400; }
+  .field input, .field select, .field textarea { min-height: 48px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--ink); font: 400 16px "IBM Plex Sans", system-ui, sans-serif; }
+  .field input, .field select { height: 48px; padding: 0 16px; }
+  .field textarea { min-height: 160px; padding: 14px 16px; resize: vertical; }
+  .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--ink-muted); }
+  .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+  .field select { width: 100%; appearance: none; }
+  .select-wrap { position: relative; }
+  .select-wrap::after { position: absolute; top: 50%; right: 18px; width: 7px; height: 7px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); content: ""; transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+  .field select:invalid { color: var(--ink-muted); }
+  .field input:-webkit-autofill, .field select:-webkit-autofill, .field textarea:-webkit-autofill { -webkit-text-fill-color: var(--ink); box-shadow: 0 0 0 1000px var(--bg) inset; }
+  .field--error input, .field--error select, .field--error textarea { border-color: var(--danger); }
+  .field__error { display: flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--danger); font-size: 14px; }
+  .field__error svg { width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.75; }
+  .contact-submit { margin-top: 24px; }
+  .contact-status { display: flex; align-items: center; gap: 8px; min-height: 24px; margin-top: 16px; color: var(--ink-muted); font-size: 15px; }
+  .contact-status:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .contact-status svg { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.75; }
+  .contact-status--success { color: var(--success); }
+  .contact-status--error { color: var(--danger); }
+  @media (max-width: 1023px) {
+    .contact-layout { grid-template-columns: 1fr; }
+    .contact-intro, .contact-form { grid-column: 1; }
+  }
+  @media (max-width: 639px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .field--wide { grid-column: 1; }
+    .contact-submit { width: 100%; }
+  }
+}

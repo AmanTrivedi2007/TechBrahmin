@@ -1,0 +1,76 @@
+/* Owns reset, typography, links and focus-visible styles. */
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    transition: background-color 160ms ease, color 160ms ease;
+  }
+  #root { width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1, h2, h3 {
+    margin: 0;
+    font-family: "Archivo", system-ui, sans-serif;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  h1 {
+    max-width: none;
+    font-size: clamp(2.5rem, 5.5vw, 5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    max-width: 18ch;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  h3 {
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  p {
+    max-width: 65ch;
+    margin: 0;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+  .head { margin-bottom: 40px; }
+  .head p { margin-top: 18px; }
+  .skip-link {
+    position: fixed;
+    z-index: 100;
+    top: 8px;
+    left: 8px;
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    background: var(--ink);
+    color: var(--bg);
+    transform: translateY(-140%);
+    text-decoration: none;
+  }
+  .skip-link:focus { transform: translateY(0); }
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    h1 { font-size: clamp(2.75rem, 13vw, 4.5rem); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none;
+      transition: none;
+      scroll-behavior: auto;
+    }
+  }
+}

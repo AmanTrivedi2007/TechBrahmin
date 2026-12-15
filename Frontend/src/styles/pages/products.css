@@ -1,0 +1,6 @@
+/* Owns product-specific presentation. */
+@layer pages {
+  .panel { margin-top: 40px; padding: 32px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; padding-block: 16px; border-block: 1px solid var(--line); }
+  .chips span { color: var(--ink); }
+}

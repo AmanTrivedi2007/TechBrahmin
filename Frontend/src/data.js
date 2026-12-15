@@ -1,10 +1,10 @@
 export const SERVICES = [
-  ['</>', 'Custom Software', 'Web apps, APIs and internal tools built to your spec.'],
-  ['{ }', 'SaaS Engineering', 'Extend, scale and maintain your existing SaaS product.'],
-  ['◈', 'White-label for Agencies', 'We build under your brand so you can say yes to more clients.'],
-  ['⇄', 'Dedicated Teams', 'Engineers embedded in your workflow, tools and rituals.'],
-  ['✦', 'AI & Automation', 'Practical AI features and automation that save real time.'],
-  ['☁', 'Cloud & DevOps', 'Reliable deployments, CI/CD and monitoring.'],
+  ['', 'Custom Software', 'Web apps, APIs and internal tools built to your spec.'],
+  ['', 'SaaS Engineering', 'Extend, scale and maintain your existing SaaS product.'],
+  ['', 'White-label for Agencies', 'We build under your brand so you can say yes to more clients.'],
+  ['', 'Dedicated Teams', 'Engineers embedded in your workflow, tools and rituals.'],
+  ['', 'AI & Automation', 'AI features and workflow automation that remove manual work from your product or your team.'],
+  ['', 'Cloud & DevOps', 'Reliable deployments, CI/CD and monitoring.'],
 ]
 export const STEPS = [
   ['01', 'Discover', 'A short call to understand your goals, stack and constraints.'],
@@ -25,6 +25,6 @@ export const PILLARS = [
 ]
 export const PHASES = [
   ['NOW', 'Services', 'Engineering support and software solutions for B2B companies and agencies.', ['live', 'Live']],
-  ['NEXT', 'Products', 'Our own software products, built in-house from what we learn.', ['build', 'Building']],
+  ['NEXT', 'Products', 'Our own software products, built in-house based on need.', ['build', 'Building']],
   ['LATER', 'Deeper technology', 'Bigger bets in advanced technology. More to come.', ['soon', 'Soon']],
 ]

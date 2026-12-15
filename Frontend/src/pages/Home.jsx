@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Scene } from '../components/Art'
-import { Card, CTA, Head, Steps, useTitle } from '../components/ui'
+import { CTA, Steps, useTitle } from '../components/ui'
 import { PHASES, PILLARS, SERVICES } from '../data'
 
 export default function Home() {
@@ -8,37 +8,35 @@ export default function Home() {
   return (
     <>
       <section className="hero wrap">
-        <div>
-          <span className="pill">Software · Engineering · Products</span>
-          <h1>We build what your <em>technology</em> needs next.</h1>
+        <div className="hero-copy">
+          <h1>We build what your technology needs next.</h1>
           <p className="lead">Tech Brahmin partners with agencies and software companies to design, build and scale their products, and is building products of its own.</p>
           <div className="row">
             <Link className="btn" to="/contact">Start a project</Link>
             <Link className="btn ghost" to="/services">Explore services</Link>
           </div>
         </div>
-        <Scene />
+        <div className="hero-panel"><Scene /></div>
       </section>
 
-      <section className="wrap">
-        <Head k="Who we are" t="An engineering-first technology company" />
-        <div className="grid">{PILLARS.map(([t, d]) => <Card key={t} icon="●" title={t} text={d} />)}</div>
+      <section className="content-section wrap split-section">
+        <div className="rail"><h2>An engineering-first technology company</h2><p>We work from the problem outward, choosing the technology and level of process that fit the software being built.</p></div>
+        <div className="split-content values-list">{PILLARS.map(([title, description]) => <article key={title}><h3>{title}</h3><p>{description}</p></article>)}</div>
       </section>
 
-      <section className="wrap">
-        <Head k="What we do" t="Software support and solutions for B2B" />
-        <div className="grid">{SERVICES.slice(0, 3).map(([i, t, d]) => <Card key={t} icon={i} title={t} text={d} />)}</div>
-        <p className="more"><Link to="/services">See all services →</Link></p>
+      <section className="content-section wrap split-section">
+        <div className="rail"><h2>Software support and solutions for B2B</h2><Link className="text-link" to="/services">Explore all services</Link></div>
+        <div className="split-content service-ledger">{SERVICES.map(([, title, description]) => <article className="ledger-row" key={title}><h3>{title}</h3><p>{description}</p></article>)}</div>
       </section>
 
-      <section className="wrap">
-        <Head k="How we collaborate" t="Simple, Transparent, Fast" />
+      <section className="content-section wrap split-section">
+        <div className="rail"><h2>A direct path from first call to launch</h2></div>
         <Steps />
       </section>
 
-      <section className="wrap">
-        <Head k="Where we're going" t="Services today. Products next." />
-        <div className="grid">{PHASES.map(([i, t, d, tag]) => <Card key={t} icon={i} title={t} text={d} tag={tag} />)}</div>
+      <section className="content-section wrap split-section">
+        <div className="rail"><h2>Services today. Products next.</h2></div>
+        <div className="split-content direction-list">{PHASES.map(([, title, description]) => <article key={title}><h3>{title}</h3><p>{description}</p></article>)}</div>
       </section>
 
       <section className="wrap"><CTA t="Have something to build? Let's talk." /></section>

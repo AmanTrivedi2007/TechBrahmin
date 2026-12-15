@@ -1,0 +1,18 @@
+/* Owns legacy form controls pending the Contact redesign. */
+@layer components {
+  .form, .inline { display: grid; max-width: 700px; gap: 16px; }
+  .inline { grid-template-columns: 1fr auto; align-items: start; }
+  .inline .err { grid-column: 1 / -1; }
+  input, select, textarea { width: 100%; min-height: 48px; padding: 11px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: 400 17px "IBM Plex Sans", system-ui, sans-serif; }
+  textarea { min-height: 140px; resize: vertical; }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+  input::placeholder, textarea::placeholder { color: var(--ink-muted); }
+  .form .btn { justify-self: start; }
+  .hp { position: absolute; left: -9999px; width: 1px; opacity: 0; }
+  .ok { color: var(--success); }
+  .err { margin: 0; color: var(--error); }
+  @media (max-width: 640px) {
+    .inline { grid-template-columns: 1fr; }
+    .inline .err { grid-column: 1; }
+  }
+}

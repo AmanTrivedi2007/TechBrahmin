@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">TechBrahmin</title>
+  <!-- Circle only, transparent outside -->
+  <circle fill="#F4F6FA" cx="256" cy="256" r="248"/>
+
+  <g transform="translate(0,25)">
+    <!-- Tilak: elongated vertical mark -->
+    <rect fill="#E5312B" x="234" y="70" width="44" height="76" rx="22"/>
+
+    <!-- Bold T: Tech -->
+    <rect fill="#0B1220" x="146" y="170" width="220" height="54" rx="27"/>
+    <rect fill="#0B1220" x="229" y="170" width="54" height="222" rx="27"/>
+
+    <!-- Code brackets around the stem: software engineering -->
+    <polyline fill="none" stroke="#0B1220" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" points="190,272 150,314 190,356"/>
+    <polyline fill="none" stroke="#0B1220" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" points="322,272 362,314 322,356"/>
+  </g>
+</svg>

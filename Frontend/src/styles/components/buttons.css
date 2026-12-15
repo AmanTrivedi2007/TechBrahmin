@@ -1,0 +1,14 @@
+/* Owns primary, secondary and text-link buttons. */
+@layer components {
+  .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 8px; padding: 16px 28px; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--accent); color: var(--accent-contrast); font: 600 16px "IBM Plex Sans", system-ui, sans-serif; text-decoration: none; cursor: pointer; transition: color 160ms ease, background-color 160ms ease, transform 160ms ease; }
+  .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); transform: translateY(-1px); }
+  .btn.ghost { border: 1.5px solid var(--ink); background: transparent; color: var(--ink); }
+  .btn.ghost:hover { border-color: var(--ink); background: var(--ink); color: var(--bg); }
+  .btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
+  .text-link { display: inline-block; margin-top: 24px; color: var(--link); }
+  @media (max-width: 640px) {
+    .row { align-items: stretch; flex-direction: column; }
+    .row .btn { width: 100%; }
+  }
+}

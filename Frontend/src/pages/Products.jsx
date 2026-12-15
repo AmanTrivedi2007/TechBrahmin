@@ -24,7 +24,7 @@ export default function Products() {
   useTitle('Products')
   return (
     <section className="wrap page">
-      <Head k="Products" t="Software products, built in-house" p="We turn what we learn from client work into products of our own. Here's the path." />
+      <Head k="Products" t="Software products, built in-house" p="Coming Soon !" />
       <div className="grid">{PHASES.map(([i, t, d, tag]) => <Card key={t} icon={i} title={t} text={d} tag={tag} />)}</div>
       <Reveal className="panel">
         <h3>Get early access</h3>

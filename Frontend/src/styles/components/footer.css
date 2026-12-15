@@ -1,0 +1,20 @@
+/* Owns the footer grid and navigation. */
+@layer components {
+  .foot { border-top: 1px solid var(--line); }
+  .foot .wrap { display: grid; grid-template-columns: 1fr auto; gap: 24px 48px; align-items: end; min-height: 180px; padding-block: 32px; }
+  .foot-brand { max-width: 560px; }
+  .foot-brand p { margin-top: 12px; }
+  .foot-right { display: grid; justify-items: end; gap: 12px; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+  .foot-links a, .foot-email { color: var(--ink); font-size: 15px; }
+  .foot-links a:hover, .foot-email:hover { color: var(--link); }
+  .foot-copy { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
+  @media (max-width: 820px) {
+    .foot .wrap { grid-template-columns: 1fr; align-items: start; }
+    .foot-right { justify-items: start; }
+    .foot-copy { grid-column: 1; }
+  }
+  @media (max-width: 640px) {
+    .foot-links { align-items: flex-start; flex-direction: column; gap: 10px; }
+  }
+}

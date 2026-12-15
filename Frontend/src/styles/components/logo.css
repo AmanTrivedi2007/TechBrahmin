@@ -1,0 +1,13 @@
+/* Owns the brand logo and footer size modifier. */
+@layer components {
+  .logo-link { text-decoration: none; }
+  .logo { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; color: var(--ink); text-decoration: none; }
+  .logo-img { width: 36px; height: 36px; }
+  .logo-img--dark { display: none; }
+  :root[data-theme="dark"] .logo-img--light { display: none; }
+  :root[data-theme="dark"] .logo-img--dark { display: block; }
+  .logo-word { font-family: "Archivo", system-ui, sans-serif; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.03em; }
+  .logo-word span { color: var(--ink); font-weight: 500; }
+  .logo-word strong { color: var(--ink); font-weight: 800; }
+  .logo--footer .logo-img { width: 44px; height: 44px; }
+}
